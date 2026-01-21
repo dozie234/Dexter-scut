@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="font/css/all.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    
+    <title>dexter</title>
+</head>
+<body>
+ <header class="header">
+  <nav class="navbar">
+    <div class="logo">
+      <img src="image/logo-removebg-preview (5).png" alt="">
+    </div>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Book Now</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger (mobile only) -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <!-- Close Button -->
+      <div class="close-btn" id="closeMenu">&times;</div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#book">Book Now</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<section class="hero" id="home">
+  <div class="hero-content reveal">
+    <h1>Premium Home-Service Haircuts</h1>
+    <p>We bring professional grooming straight to your doorstep. Stylish, clean, and convenient.</p>
+    <div class="hero-buttons">
+      <a href="#book" class="btn primary-btn">Book Now</a>
+      <a href="#service" class="btn secondary-btn">View Services</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="about reveal" id="about">
+  <div class="about-content">
+    <h2>About Dexter’s Cut</h2>
+    <p>
+      Dexter’s Cut is a professional home-service barber. We bring the freshest haircuts and sharpest beard trims straight to your doorstep.  
+      Clean tools, skilled hands, and a hassle-free experience — all in the comfort of your home.
+    </p>
+  </div>
+</section>
+
+<section class="services" id="service">
+  <h2>Our Services</h2>
+
+  <div class="services-grid">
+    <div class="service-card reveal ">
+      <h3>Haircut</h3>
+      <p>Clean and modern haircut delivered at your home.</p>
+      <span class="price">₦2,500</span>
+      <a href="#booking" class="btn primary-btn">Book Now</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Beard Trim</h3>
+      <p>Sharp beard shaping and trimming.</p>
+      <span class="price">₦1,500</span>
+      <a href="#booking" class="btn primary-btn">Book Now</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Haircut + Beard</h3>
+      <p>Complete grooming package at your doorstep.</p>
+      <span class="price">₦4,000</span>
+      <a href="#booking" class="btn primary-btn">Book Now</a>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Swiper -->
+ <section class="gallery reveal">
+  <h2>Recent Cuts</h2>
+
+  <!-- Swiper Slider -->
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="image/1c.jpg" alt="Haircut"></div>
+      <div class="swiper-slide"><img src="image/2c.jpg" alt="Haircut"></div>
+      <div class="swiper-slide"><img src="image/3c.jpg" alt="Haircut"></div>
+      <div class="swiper-slide"><img src="image/4c.jpg" alt="Haircut"></div>
+    </div>
+
+    <!-- Pagination dots -->
+    <div class="swiper-pagination"></div>
+
+    <!-- Arrows (desktop only) -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<section class="booking reveal" id="book">
+  <h2>Book a Home Service Cut</h2>
+  <p>Professional grooming at your convenience.</p>
+
+  <a href="https://wa.me/2347055275292" class="book-btn">
+    Book Appointment
+  </a>
+</section>
+
+<section class="contact reveal" id="contact">
+  <h2>Contact Dexter’s Cut</h2>
+  <p>Have a question or want to book directly? Reach us on WhatsApp.</p>
+
+  <a href="https://wa.me/2347055275292" class="contact-btn" target="_blank">
+    WhatsApp Us
+  </a>
+</section>
+</body>
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+</html>

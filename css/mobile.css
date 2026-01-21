@@ -1,0 +1,113 @@
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar {
+    padding: 20px 30px;
+  }
+   .navbar.scrolled {
+    padding: 12px 30px;
+  }
+    .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+   .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+  
+
+  .services {
+    padding: 60px 16px;
+  }
+
+  .services h2 {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+
+  .services-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .service-card {
+    padding: 24px;
+    border-radius: 12px;
+  }
+
+  .service-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .service-card p {
+    font-size: 0.9rem;
+  }
+
+  .price {
+    font-size: 1.1rem;
+  }
+
+  .service-card .btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 0.95rem;
+  }
+    .slider-track img {
+    width: 33%;
+    height: 260px;
+  }
+
+  .nav {
+    display: block;
+  }
+   .swiper-button-next,
+  .swiper-button-prev {
+    display: block;
+  }
+  .swiper-slide img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.gallery h2{
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+  .contact h2 {
+    font-size: 1.5rem;
+  }
+
+  .contact p {
+    font-size: 0.9rem;
+  }
+
+  .contact-btn {
+    width: 100%;
+    padding: 14px 0;
+  }
+  .logo img{
+    max-height:50px ;
+    width: 50px;
+  }
+}
